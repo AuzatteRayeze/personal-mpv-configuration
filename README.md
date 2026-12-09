@@ -6,15 +6,16 @@ Credit for those files that were not created by me goes completely towards their
 
 # Tuned for my personal desktop (Desktop Battlestation Specifications)
 
-Processor: AMD Ryzen 7 5800X3D 4.5GHz Boost with -30 Curve Optimizer applied All Core
+Processor: AMD Ryzen 9 9950X3D2 5.6Ghz PBO2 CO -30
 
-Graphics Card: AMD Radeon XFX Mercury Magnetic Air 9070XT | GFXClk @~3300MHz | MEMClk Fast Timings @2814MHz(2800MHz)
+Graphics Card: AMD Radeon XFX Mercury Magnetic Air 9070XT | GFXClk @~3200MHz | MEMClk Fast Timings @2814MHz(2800MHz)
 
-Motherboard: ASUS ROG STRIX B550-F (Heavily Tweaked BIOS Settings)
+Motherboard: ASUS ROG STRIX X870E-E Gaming WIFI (Heavily Tweaked BIOS Settings)
 
-RAM: G.SKILL Ripjaws 32GB (2x16GB) 4000MHz CL18 | Infinity Fabric: 2000MHz
+RAM: KLEVV SK Hynix 32GB (2x16GB) 7200Mhz CL34 | Infinity Fabric: 2200MHz
 
-Storage: Fantom Drives VENOM8 2TB Gen 4 M.2 NVMe | Read: 7400MB/s Write: 6900MB/s
+Storage: Samsung 9100 Pro Gen 5 M.2 NVMe | Read: 14800MB/s Write: 13400MB/s
+FANTOM VENOM8 2TB Gen 4 M.2 NVMe | Read: 7400MB/s Write: 6900MB/s
 
 # Monitor Specifications
 
