@@ -31,7 +31,7 @@ This configuration is being used with the latest official mpv development build 
 
 # General Settings
 **AMD Radeon Software Settings**
-<img width="3838" height="2098" alt="image" src="https://github.com/user-attachments/assets/4c12bd79-0bc0-4a18-9616-35319a5d0f84" />
+<img width="1448" height="1010" alt="Screenshot 2026-12-16 205714" src="https://github.com/user-attachments/assets/9784b847-8edb-42e4-9a01-131688b60a8a" />
 
 **SmoothVideoPlayer4 Settings**
 Best Settings Utilizing SVP4 Interpolation Engine for 4K120fps playback
